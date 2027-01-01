@@ -1,7 +1,7 @@
 {
   "game": "Rob Run",
   "active": true,
-  "dumped_at": "2026-12-31",
+  "dumped_at": "2027-01-01",
   "count": 314,
   "offsets": {
     "battle_model_ti": 149800592,
@@ -108,7 +108,7 @@
     "brain_cam": 96,
     "cam_fov": 368,
     "item_desc_ti": 150354560,
-    "slot_ti": 145510496,
+    "slot_ti": 150057264,
     "desc_type": 32,
     "desc_rarity": 48,
     "desc_ammo_fn": 104,
@@ -187,8 +187,8 @@
     "ism_item": 24,
     "isi_data": 16,
     "desc_stack": 52,
-    "desc_dur": 144,
-    "desc_has_dur": 148,
+    "desc_dur": 152,
+    "desc_has_dur": 156,
     "ammo_base": 32,
     "ammo_mod_fn": 40,
     "isp_mod": 32,
